@@ -1,5 +1,5 @@
 {
- "nowych_w_ostatnim": 99,
+ "nowych_w_ostatnim": 140,
  "ostatni_przeglad": "2026-12-04T11:00:00+01:00",
- "zrodla": "Przegląd ręczny (automat nie działa: nieważny token). Portal komorniczy DZIAŁAŁ: przejrzano 325 obwieszczeń o licytacji ruchomości z 16 województw, dodano 40 (bez zdjęć – portal podaje je tylko przez zablokowane API). OLX: 24 zapytania, 37 nowych. Otomoto: 16 nowych (maszyny budowlane: 0 wyników). Sprzedajemy.pl: 5 nowych. KDR Kraków: 1 nowa. AMW: tylko przetarg na odpady, pominięty. PKO Leasing: w trakcie sprawdzania. WebSearch: pominięty. Nie działało: tabelaofert.pl (403). Usunięto 16 nieaktualnych ogłoszeń, do 42 starych ofert dodano zdjęcia. Ceny rynkowe to szacunki."
+ "zrodla": "Przegląd ręczny (automat nie działa: nieważny token). Portal komorniczy DZIAŁAŁ: przejrzano 325 obwieszczeń o licytacji ruchomości z 16 województw, dodano 40 (bez zdjęć – portal podaje je tylko przez zablokowane API). OLX: 24 zapytania, 37 nowych. Otomoto: 16 nowych (maszyny budowlane: 0 wyników). Sprzedajemy.pl: 5 nowych. KDR Kraków: 1 nowa. AMW: tylko przetarg na odpady, pominięty. PKO Leasing: sprzęt budowlany (10 aukcji), pojazdy (11 stron, 102 aukcje), naczepy (7, nic ciekawego); dodano nowe aukcje, usunięto 37 zakończonych. Tekst „KUP TERAZ” na stronach PKO to ukryty szablon, nie stan aukcji. WebSearch: pominięty. Nie działało: tabelaofert.pl (403). Usunięto 16 nieaktualnych ogłoszeń, do 42 starych ofert dodano zdjęcia. Ceny rynkowe to szacunki."
 }
