@@ -35,6 +35,18 @@
   "syndyk": "",
   "uwagi": "Zdemontowane wyposażenie sklepów. Wykaz w PDF na stronie, ceny minimalne w kancelarii."
  },
+ "alu-ideal": {
+  "adres": "",
+  "branza": "ślusarka aluminiowa (drzwi, okna)",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "ALU-IDEAL sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (Sprzedajemy.pl)",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": ""
+ },
  "amw": {
   "adres": "oddziały regionalne w całej Polsce",
   "branza": "pojazdy wojskowe, ciężarówki, części, sprzęt",
@@ -46,6 +58,18 @@
   "sygnatura": "",
   "syndyk": "",
   "uwagi": "Przetargi pisemne i ustne. Sprzęt często niesprawny, ale bardzo tani."
+ },
+ "british-automotive-centrum": {
+  "adres": "Warszawa",
+  "branza": "dealer samochodów (Jaguar Land Rover)",
+  "kancelaria": "ASK Legal Kancelaria Radcy Prawnego Aleksandra Strynkiewicz-Kondracka",
+  "krs": "0000094317",
+  "nazwa": "British Automotive Centrum sp. z o.o. w upadłości",
+  "sad": "Sąd Rejonowy dla m.st. Warszawy, XVIII Wydział Gospodarczy",
+  "sprzedajacy": "konto OLX „Syndyk”",
+  "sygnatura": "WA1M/GUp/56/2023",
+  "syndyk": "",
+  "uwagi": "NIP 5220002570. Pojazdy ze spisu inwentarza; informacje na stronie kancelarii w zakładce Licytacje → Ruchomości. Branża wpisana na podstawie nazwy i sprzedawanego auta."
  },
  "budostal5": {
   "adres": "ul. Na Załęczu 1D, 31-587 Kraków",
@@ -59,6 +83,18 @@
   "syndyk": "Mirosław Filipak",
   "uwagi": "Wykaz sprzętu wysyła sekretariat na prośbę mailową. Oględziny w dni robocze 7–15 po umówieniu."
  },
+ "carola": {
+  "adres": "Gubin",
+  "branza": "produkcja mebli tapicerowanych (wg sprzedawanych maszyn)",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Carola Sp. z o.o. JV w upadłości",
+  "sad": "",
+  "sprzedajacy": "konto OLX „carola.upadlosc”",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": "Syndyk sprzedaje po kolei maszyny stolarskie i szwalnicze; konkursy ofert z wadium."
+ },
  "cosytex": {
   "adres": "Toruń",
   "branza": "",
@@ -70,6 +106,18 @@
   "sygnatura": "TO1T/GU/417/2026",
   "syndyk": "",
   "uwagi": "Sprzedaje wózki widłowe Toyota; otwarcie ofert 01.12.2026, 09:30."
+ },
+ "cz1c-gu-178-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Firma niepodana (CZ1C/GU/178/2026)",
+  "sad": "Sąd Rejonowy w Częstochowie, VIII Wydział Gospodarczy",
+  "sprzedajacy": "syndyk",
+  "sygnatura": "CZ1C/GU/178/2026",
+  "syndyk": "",
+  "uwagi": "Upadłość osoby fizycznej nieprowadzącej działalności, ogłoszona 27.07.2026. Ten sam syndyk sprzedaje też lekką przyczepkę Martz (2017)."
  },
  "dantex": {
   "adres": "Łomża",
@@ -106,6 +154,18 @@
   "sygnatura": "",
   "syndyk": "",
   "uwagi": "Sprzedaje kilkanaście ciężarówek (Scania, MAN, Mercedes) na Otomoto, cena minimalna netto, najwyższa oferta wygrywa."
+ },
+ "el-tech": {
+  "adres": "Wrocław",
+  "branza": "",
+  "kancelaria": "ul. Gen. Stefana Grota-Roweckiego 91, Wrocław",
+  "krs": "",
+  "nazwa": "EL-TECH Sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": "Regulaminy sprzedaży wysyłane e-mailem na prośbę."
  },
  "energo-system": {
   "adres": "ul. Energetyczna 1, 35-107 Rzeszów",
@@ -155,6 +215,42 @@
   "syndyk": "",
   "uwagi": "Osobno sprzedawane: 2× Renault Espace, Peugeot 206, kserokopiarka, gilotyna, ploter termiczny, drukarka."
  },
+ "gd1g-gup-36-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "Kancelaria Restrukturyzacyjna Lex Concept Sp. z o.o., ul. Zgoda 8 lok. 508, 81-361 Gdynia",
+  "krs": "",
+  "nazwa": "Firma niepodana (GD1G/GUp/36/2026)",
+  "sad": "Sąd Rejonowy Gdańsk-Północ w Gdańsku, VI Wydział Gospodarczy",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "GD1G/GUp/36/2026",
+  "syndyk": "",
+  "uwagi": ""
+ },
+ "gd1g-gup-s-249-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Firma niepodana (GD1G/GUp-s/249/2026)",
+  "sad": "Sąd Rejonowy Gdańsk-Północ w Gdańsku",
+  "sprzedajacy": "konto OLX „syndyk”",
+  "sygnatura": "GD1G/GUp-s/249/2026",
+  "syndyk": "",
+  "uwagi": "Upadłość osoby fizycznej nieprowadzącej działalności gospodarczej."
+ },
+ "gl1g-gups-814-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "Biuro syndyka Biel Ujma Kaczor, Katowice",
+  "krs": "",
+  "nazwa": "Firma niepodana (GL1G/GUp-s/814/2026)",
+  "sad": "Sąd Rejonowy w Gliwicach",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "GL1G/GUp-s/814/2026",
+  "syndyk": "Biel Ujma Kaczor Doradcy Restrukturyzacyjni sp. j.",
+  "uwagi": "Upadłość osoby fizycznej."
+ },
  "gotowski": {
   "adres": "Bydgoszcz",
   "branza": "budownictwo komunikacyjne i przemysłowe",
@@ -191,6 +287,18 @@
   "syndyk": "Tomasz Biel",
   "uwagi": "Warunki konkursu w zakładce „Oferty” na stronie syndyka Tomasza Biela."
  },
+ "ka1k-gup-42-2024": {
+  "adres": "Katowice, ul. Lwowska (miejsce ruchomości)",
+  "branza": "osprzęt i części do maszyn budowlanych (wg sprzedawanych rzeczy)",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Firma niepodana (KA1K/GUp/42/2024)",
+  "sad": "Sąd Rejonowy Katowice-Wschód w Katowicach",
+  "sprzedajacy": "konto OLX „Biuro syndyka”",
+  "sygnatura": "KA1K/GUp/42/2024",
+  "syndyk": "Tomasz Biel",
+  "uwagi": "Warunki konkursu w zakładce „Oferty” na stronie syndyka Tomasza Biela. Konkurs do 9.12.2026 godz. 16:00."
+ },
  "kareja": {
   "adres": "Nowy Sącz",
   "branza": "",
@@ -214,6 +322,474 @@
   "sygnatura": "",
   "syndyk": "",
   "uwagi": "Wykaz ruchomości wysyłany mailem po kontakcie."
+ },
+ "komornik-bak-stalowa-wola": {
+  "adres": "1-go Sierpnia 12/513, 37-450 Stalowa Wola",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr VI w Stalowej Woli, 1-go Sierpnia 12/513, 37-450 Stalowa Wola",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Stalowej Woli – Ewelina Bąk",
+  "sad": "Sąd Rejonowy w Stalowej Woli",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 17/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-brudzynski-torun": {
+  "adres": "Królowej Jadwigi 9/4, 87-100 Toruń",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XXIII w Toruniu, Królowej Jadwigi 9/4, 87-100 Toruń",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Toruniu – Łukasz Brudzyński",
+  "sad": "Sąd Rejonowy w Toruniu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 35/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-cabaj-gora-kalwaria": {
+  "adres": "Budowlanych 3a/2, 05-530 Góra Kalwaria",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Górze Kalwarii, Budowlanych 3a/2, 05-530 Góra Kalwaria",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Piasecznie – Piotr Cabaj",
+  "sad": "Sąd Rejonowy w Piasecznie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmp 5/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-chojnicki-ostrow-mazowiecka": {
+  "adres": "Grota Roweckiego 3, 07-300 Ostrów Mazowiecka",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Ostrowi Mazowieckiej, Grota Roweckiego 3, 07-300 Ostrów Mazowiecka",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Ostrowi Mazowieckiej – Mariusz Chojnicki",
+  "sad": "Sąd Rejonowy w Ostrowi Mazowieckiej",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 4/26, GKm 6/26, GKm 7/26, GKm 8/26, GKm 9/26, GKm 12/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-ciepieniak-grojec": {
+  "adres": "Sportowa 7/l.114, 05-600 Grójec",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Grójcu, Sportowa 7/l.114, 05-600 Grójec",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Grójcu – Arkadiusz Ciepieniak",
+  "sad": "Sąd Rejonowy w Grójcu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 102/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-dziedzic-minsk-mazowiecki": {
+  "adres": "ul. Kazikowskiego 9F, 05-300 Mińsk Mazowiecki",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Mińsku Mazowieckim, ul. Kazikowskiego 9F, 05-300 Mińsk Mazowiecki",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Mińsku Mazowieckim – Mirosław Dziedzic",
+  "sad": "Sąd Rejonowy w Mińsku Mazowieckim",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmn 52/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-dziuban-mielec": {
+  "adres": "Sienkiewicza 42, 39-300 Mielec",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Mielcu, Sienkiewicza 42, 39-300 Mielec",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Mielcu – Łukasz Dziuban",
+  "sad": "Sąd Rejonowy w Mielcu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 1098/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-gagalo-strzelce-krajenskie": {
+  "adres": "ul. Gorzowska 3, 66-500 Strzelce Krajeńskie",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Strzelcach Krajeńskich, ul. Gorzowska 3, 66-500 Strzelce Krajeńskie",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Strzelcach Krajeńskich – Przemysław Gągało",
+  "sad": "Sąd Rejonowy w Strzelcach Krajeńskich",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 593/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-gizewski-wroclaw": {
+  "adres": "Legnicka 52A/3, 54-204 Wrocław",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V we Wrocławiu, Legnicka 52A/3, 54-204 Wrocław",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR dla Wrocławia-Fabrycznej we Wrocławiu – Michał Giżewski",
+  "sad": "Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 118/25, Km 1050/26, KM 1050/26, Kms 107/26, Gkm 338/26, Gkm 346/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-grzona-wejherowo": {
+  "adres": "Jana III Sobieskiego 221/2A, 84-200 Wejherowo",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Wejherowie, Jana III Sobieskiego 221/2A, 84-200 Wejherowo",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Wejherowie – Adam Grzona",
+  "sad": "Sąd Rejonowy w Wejherowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 1990/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-guzik-poznan": {
+  "adres": "ul. Kochanowskiego 4/6, 60-844 Poznań",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V w Poznaniu, ul. Kochanowskiego 4/6, 60-844 Poznań",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR Poznań-Grunwald i Jeżyce w Poznaniu – Bartosz Guzik",
+  "sad": "Sąd Rejonowy Poznań-Grunwald i Jeżyce w Poznaniu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 78/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-janik-rzeszow": {
+  "adres": "Al. Gen. L. Okulickiego 14/12, 35-206 Rzeszów",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XIII w Rzeszowie, Al. Gen. L. Okulickiego 14/12, 35-206 Rzeszów",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Rzeszowie – Mateusz Janik",
+  "sad": "Sąd Rejonowy w Rzeszowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 59/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kafka-knurow": {
+  "adres": "Dworcowa 10A/224, 44-190 Knurów",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr III w Knurowie, Dworcowa 10A/224, 44-190 Knurów",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Gliwicach – Aleksander Kafka",
+  "sad": "Sąd Rejonowy w Gliwicach",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 427/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kowalski-miastko": {
+  "adres": "ul. Kaszubska 21, 77-200 Miastko",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Miastku, ul. Kaszubska 21, 77-200 Miastko",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Miastku – Ireneusz Kowalski",
+  "sad": "Sąd Rejonowy w Miastku",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmp 30/13",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kuderski-krotoszyn": {
+  "adres": "Rawicka 1, 63-700 Krotoszyn",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Krotoszynie, Rawicka 1, 63-700 Krotoszyn",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Krotoszynie – Tomasz Kuderski",
+  "sad": "Sąd Rejonowy w Krotoszynie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 48/24",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kwater-rzeszow": {
+  "adres": "Chodkiewicza 6/3, 35-030 Rzeszów",
+  "branza": "",
+  "kancelaria": "Chodkiewicza 6/3, 35-030 Rzeszów",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Rzeszowie – Jakub Kwater",
+  "sad": "Sąd Rejonowy w Rzeszowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 277/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-lebioda-szczecin": {
+  "adres": "Ku Słońcu 32, 71-899 Szczecin",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XXVI w Szczecinie, Ku Słońcu 32, 71-899 Szczecin",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR Szczecin-Prawobrzeże i Zachód w Szczecinie – Piotr Lebioda",
+  "sad": "Sąd Rejonowy Szczecin-Prawobrzeże i Zachód w Szczecinie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 31/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-lorens-chelmno": {
+  "adres": "Grudziądzka 15B, 86-200 Chełmno",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Chełmnie, Grudziądzka 15B, 86-200 Chełmno",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Chełmnie – Przemysław Lorens",
+  "sad": "Sąd Rejonowy w Chełmnie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 2299/24",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-matuszak-bialogard": {
+  "adres": "ul. Władysława Sikorskiego 25B/20, 78-200 Białogard",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Białogardzie, ul. Władysława Sikorskiego 25B/20, 78-200 Białogard",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Białogardzie – Waldemar Matuszak",
+  "sad": "Sąd Rejonowy w Białogardzie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 264/25, GKm 27/24",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-michalewicz-warszawa": {
+  "adres": "Wrocławska 2 A, 01-493 Warszawa",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XII w Warszawie, Wrocławska 2 A, 01-493 Warszawa",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR dla Warszawy-Żoliborza w Warszawie – Marek Michalewicz",
+  "sad": "Sąd Rejonowy dla Warszawy-Żoliborza w Warszawie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmp 15/23, Kmp 16/17, Kmp 14/20",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-michalik-jastrzebie-zdroj": {
+  "adres": "1 Maja 7/4, 44-335 Jastrzębie-Zdrój",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr VIII w Jastrzębiu-Zdroju, 1 Maja 7/4, 44-335 Jastrzębie-Zdrój",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Jastrzębiu Zdroju – Kamil Michalik",
+  "sad": "Sąd Rejonowy w Jastrzębiu Zdroju",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 168/24, Km 169/24, Km 633/25, Gkm 18/26, Gkm 21/26, Gkm 22/26, Gkm 28/26, Gkm 34/26, Gkm 87/26, Gkm 88/26, Gkm 89/26, Gkm 90/26, Gkm 91/26, Gkm 92/26, Gkm 93/26, Gkm 94/26, Gkm 95/26, Gkm 96/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-nejman-biala-podlaska": {
+  "adres": "Piłsudskiego 13/14, 21-500 Biała Podlaska",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V w Białej Podlaskiej, Piłsudskiego 13/14, 21-500 Biała Podlaska",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Białej Podlaskiej – Łukasz Nejman",
+  "sad": "Sąd Rejonowy w Białej Podlaskiej",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 64/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-piskula-czestochowa": {
+  "adres": "ul. Okólna 81a, 42-218 Częstochowa",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XVI w Częstochowie, ul. Okólna 81a, 42-218 Częstochowa",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Częstochowie – Agnieszka Piskuła",
+  "sad": "Sąd Rejonowy w Częstochowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 515/24",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-przybylowicz-kolobrzeg": {
+  "adres": "ul. ppor. Edmunda Łopuskiego 27/1A 1, 78-100 Kołobrzeg",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr IV w Kołobrzegu, ul. ppor. Edmunda Łopuskiego 27/1A 1, 78-100 Kołobrzeg",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Kołobrzegu – Krzysztof Przybyłowicz",
+  "sad": "Sąd Rejonowy w Kołobrzegu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 126/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-saniukowicz-bialystok": {
+  "adres": "ul. Piękna 1/206, 15-282 Białystok",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Białymstoku, ul. Piękna 1/206, 15-282 Białystok",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Białymstoku – Maciej Saniukowicz",
+  "sad": "Sąd Rejonowy w Białymstoku",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 19/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-scibich-bydgoszcz": {
+  "adres": "Poznańska 19/5A, 85-129 Bydgoszcz",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XXVIII w Bydgoszczy, Poznańska 19/5A, 85-129 Bydgoszcz",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Bydgoszczy – Krzysztof Ścibich",
+  "sad": "Sąd Rejonowy w Bydgoszczy",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmp 18/22",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-smolarz-pila": {
+  "adres": "ul. Piekarskiej 6A/L, 64-920 Piła",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr IV w Pile, ul. Piekarskiej 6A/L, 64-920 Piła",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Pile – Emil Smolarz",
+  "sad": "Sąd Rejonowy w Pile",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 581/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-sobel-sopot": {
+  "adres": "al. Niepodległości 739/U1A, 81-855 Sopot",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Sopocie, al. Niepodległości 739/U1A, 81-855 Sopot",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Sopocie – Marcin Sobel",
+  "sad": "Sąd Rejonowy w Sopocie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 1206/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-stachecki-nowa-sol": {
+  "adres": "Portowa 6/1, 67-100 Nowa Sól",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr IV w Nowej Soli, Portowa 6/1, 67-100 Nowa Sól",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Nowej Soli – Adrian Stachecki",
+  "sad": "Sąd Rejonowy w Nowej Soli",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 19/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-stopczynski-plock": {
+  "adres": "Królewiecka 21/2b, 09-402 Płock",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr VIII w Płocku, Królewiecka 21/2b, 09-402 Płock",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Płocku – Paweł Stopczyński",
+  "sad": "Sąd Rejonowy w Płocku",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmp 1/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-szczepanska-czestochowa": {
+  "adres": "Małopolska 40AA, 42-200 Częstochowa",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XX w Częstochowie, Małopolska 40AA, 42-200 Częstochowa",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Częstochowie – Aneta Szczepańska",
+  "sad": "Sąd Rejonowy w Częstochowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 22/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-szydlo-rzeszow": {
+  "adres": "ks. Jałowego 6A/26, 35-010 Rzeszów",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XXX w Rzeszowie, ks. Jałowego 6A/26, 35-010 Rzeszów",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Rzeszowie – Sławomir Szydło",
+  "sad": "Sąd Rejonowy w Rzeszowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 165/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-tomasiewicz-wloclawek": {
+  "adres": "ul. Kilińskiego 12a/4, 87-800 Włocławek",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr VII we Włocławku, ul. Kilińskiego 12a/4, 87-800 Włocławek",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR we Włocławku – Albert Tomasiewicz",
+  "sad": "Sąd Rejonowy we Włocławku",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 759/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-turski-legionowo": {
+  "adres": "Al. 3 Maja 22 F, 05-120 Legionowo",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V w Legionowie, Al. 3 Maja 22 F, 05-120 Legionowo",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Legionowie – Marcin Turski",
+  "sad": "Sąd Rejonowy w Legionowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 809/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-wegrzyk-wroclaw": {
+  "adres": "Honoriusza Balzaka 42A, 52-437 Wrocław",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XXXV we Wrocławiu, Honoriusza Balzaka 42A, 52-437 Wrocław",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR dla Wrocławia-Fabrycznej we Wrocławiu – Dawid Węgrzyk",
+  "sad": "Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 108/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-wiszenko-bialystok": {
+  "adres": "Henryka Sienkiewicza 46/63, 15-004 Białystok",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr XII w Białymstoku, Henryka Sienkiewicza 46/63, 15-004 Białystok",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Białymstoku – Mariusz Wiszenko",
+  "sad": "Sąd Rejonowy w Białymstoku",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmn 238/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-wojnowski-czeladz": {
+  "adres": "Rynek 2/8, 41-250 Czeladź",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr III w Czeladzi, Rynek 2/8, 41-250 Czeladź",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Czeladzi – Przemysław Wojnowski",
+  "sad": "Sąd Rejonowy w Czeladzi",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kms 63/26, Gkm 46/25, Km 1694/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-zarzycki-siedlce": {
+  "adres": "Bohaterów Getta 4/4, 08-110 Siedlce",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr VI w Siedlcach, Bohaterów Getta 4/4, 08-110 Siedlce",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Siedlcach – Michał Zarzycki",
+  "sad": "Sąd Rejonowy w Siedlcach",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 106/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "ks-service": {
+  "adres": "",
+  "branza": "agencja zatrudnienia",
+  "kancelaria": "Biuro Syndyka, ul. Kaszubska 17/4, Szczecin",
+  "krs": "",
+  "nazwa": "Agencja Zatrudnienia KS Service S.A. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "SZ1S/GUp/37/2026",
+  "syndyk": "Agnieszka Dziedzic",
+  "uwagi": ""
  },
  "kubera": {
   "adres": "Płock",
@@ -251,6 +827,18 @@
   "syndyk": "",
   "uwagi": ""
  },
+ "lumar-transport": {
+  "adres": "Żywiec",
+  "branza": "transport",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "LUMAR TRANSPORT sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": "Ten sam sprzedający wystawił też uszkodzony ciągnik MAN 18.440 TGX (2008)."
+ },
  "masurian-wood": {
   "adres": "Szymany k. Szczytna",
   "branza": "produkcja mebli ogrodowych z drewna",
@@ -263,6 +851,30 @@
   "syndyk": "",
   "uwagi": "Maszyny stolarskie, pojazdy i inne ruchomości po obniżce do 66% wyceny. Wykaz z cenami na stronie syndyka."
  },
+ "meetlify": {
+  "adres": "ul. Aleksandra Lubomirskiego 27 lok. 1, 31-509 Kraków",
+  "branza": "",
+  "kancelaria": "Kancelaria Doradców Restrukturyzacyjnych (KDR), ul. Kalwaryjska 67/3, 30-504 Kraków",
+  "krs": "",
+  "nazwa": "MEETLIFY sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (KDR Kraków)",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": ""
+ },
+ "mnm-diagnostics": {
+  "adres": "Poznań",
+  "branza": "diagnostyka medyczna / biotechnologia (wg nazwy)",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "MNM Diagnostics sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "konto OLX „MNM Diagnostics sp. z o.o. w upadłości”",
+  "sygnatura": "PO1P/GUp/7/2025",
+  "syndyk": "",
+  "uwagi": "Sprzęt elektroniczny i komputerowy (poz. 1.1–1.24 spisu inwentarza) sprzedawany wyłącznie jako całość. Adres e-mail do ofert jest w załączniku (zdjęcie w ogłoszeniu)."
+ },
  "nieznana": {
   "adres": "różne",
   "branza": "",
@@ -274,6 +886,18 @@
   "sygnatura": "",
   "syndyk": "",
   "uwagi": "Syndyk poda nazwę firmy i sygnaturę akt na prośbę."
+ },
+ "phenomena-light": {
+  "adres": "Gliwice",
+  "branza": "",
+  "kancelaria": "Kancelaria Syndyków Śląskich, ul. Traugutta 31/1, 44-370 Pszów",
+  "krs": "",
+  "nazwa": "Phenomena Light Sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": ""
  },
  "pko-leasing": {
   "adres": "plac w Słomczynie, ul. Metalowa 10, 05-600 Grójec (maszyny)",
@@ -311,6 +935,18 @@
   "syndyk": "Wojciech Gajda",
   "uwagi": "Spółka z o.o."
  },
+ "po1p-gups-189-2025": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "ul. Tadeusza Kościuszki 46, 64-300 Nowy Tomyśl",
+  "krs": "",
+  "nazwa": "Firma niepodana (PO1P/GUp-s/189/2025)",
+  "sad": "",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "PO1P/GUp-s/189/2025",
+  "syndyk": "",
+  "uwagi": "Upadłość osoby fizycznej (upadły: Mariusz Łuczak)."
+ },
  "po1p-gups-3-2025": {
   "adres": "Bolewice, wielkopolskie",
   "branza": "transport (ciężarówki)",
@@ -347,6 +983,18 @@
   "syndyk": "",
   "uwagi": "Wybór oferty 27.11.2026 o 11:00."
  },
+ "premco": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "Kancelaria Doradcy Restrukturyzacyjnego, ul. Przemysłowa 2/208, 83-000 Pruszcz Gdański",
+  "krs": "",
+  "nazwa": "PREMCO Sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (Sprzedajemy.pl)",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": "Regulamin sprzedaży obejmuje 29 ruchomości."
+ },
  "sbt": {
   "adres": "Warszawa",
   "branza": "",
@@ -358,6 +1006,18 @@
   "sygnatura": "WA1M/GUp/79/2024",
   "syndyk": "Wiesław Ostrowski",
   "uwagi": "Sprzedaje kilka pojazdów i części, m.in. silnik BMW R6."
+ },
+ "sk-bank": {
+  "adres": "ul. Wąska 18, Wołomin",
+  "branza": "bank",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Spółdzielczy Bank Rzemiosła i Rolnictwa w Wołominie w upadłości likwidacyjnej",
+  "sad": "",
+  "sprzedajacy": "syndyk",
+  "sygnatura": "",
+  "syndyk": "",
+  "uwagi": "Regulaminy przetargów na stronie www.skbank.pl."
  },
  "sw1w-gups-s-291-2026": {
   "adres": "Wałbrzych",
@@ -395,6 +1055,18 @@
   "syndyk": "",
   "uwagi": "Sprzedaż z wolnej ręki z fakturą VAT."
  },
+ "thermex-serwis": {
+  "adres": "Zabrze",
+  "branza": "",
+  "kancelaria": "Biuro syndyka, ul. Gen. W. Sikorskiego 35, 42-520 Dąbrowa Górnicza",
+  "krs": "",
+  "nazwa": "THERMEX SERWIS Sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (Sprzedajemy.pl)",
+  "sygnatura": "GL1G/GUp/24/2025",
+  "syndyk": "",
+  "uwagi": ""
+ },
  "top-toys": {
   "adres": "Szczecin",
   "branza": "handel zabawkami",
@@ -419,6 +1091,18 @@
   "syndyk": "",
   "uwagi": "Sprzedaje też Renault Master za 29 428 zł."
  },
+ "vonart": {
+  "adres": "Stanowice",
+  "branza": "",
+  "kancelaria": "",
+  "krs": "0000723492",
+  "nazwa": "Przedsiębiorstwo „Vonart” Sp. z o.o. Sp. k. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk (Sprzedajemy.pl)",
+  "sygnatura": "WR1F/GUp/50/2025",
+  "syndyk": "",
+  "uwagi": "NIP 8943127385. Sprzedaż na podstawie postanowienia sędziego-komisarza z 23.10.2026."
+ },
  "wa1m-33-2025": {
   "adres": "Warszawa",
   "branza": "druk na tkaninach (wg sprzętu)",
@@ -430,6 +1114,30 @@
   "sygnatura": "WA1M/GUp/33/2025",
   "syndyk": "",
   "uwagi": "Nazwę firmy można sprawdzić w KRZ po sygnaturze."
+ },
+ "wa2m-gu-399-2024": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "ul. Mickiewicza 19/8, Poznań",
+  "krs": "",
+  "nazwa": "Firma niepodana (WA2M/GU/399/2024)",
+  "sad": "",
+  "sprzedajacy": "syndyk (ogłoszenie z Otomoto)",
+  "sygnatura": "WA2M/GU/399/2024",
+  "syndyk": "",
+  "uwagi": "Upadłość osoby fizycznej."
+ },
+ "wa2m-gup-s-1631-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Firma niepodana (WA2M/GUp-s/1631/2026)",
+  "sad": "",
+  "sprzedajacy": "syndyk",
+  "sygnatura": "WA2M/GUp-s/1631/2026",
+  "syndyk": "",
+  "uwagi": "Upadłość osoby fizycznej."
  },
  "wilimex": {
   "adres": "Groble (gm. Jeżowe, pow. niżański)",
