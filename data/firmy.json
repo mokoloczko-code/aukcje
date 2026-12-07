@@ -215,6 +215,18 @@
   "syndyk": "",
   "uwagi": "Osobno sprzedawane: 2× Renault Espace, Peugeot 206, kserokopiarka, gilotyna, ploter termiczny, drukarka."
  },
+ "gd1g-gup-35-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "Kancelaria Radcy Prawnego i Doradcy Restrukturyzacyjnego Anna Zalewska, al. 3 Maja 44 lok. 48, 76-200 Słupsk",
+  "krs": "",
+  "nazwa": "Firma niepodana (GD1G/GUp/35/2026)",
+  "sad": "",
+  "sprzedajacy": "syndyk masy upadłości",
+  "sygnatura": "GD1G/GUp/35/2026",
+  "syndyk": "",
+  "uwagi": "Wg ogłoszenia upadłość osoby fizycznej nieprowadzącej działalności gospodarczej; syndyk nie wystawia faktury VAT."
+ },
  "gd1g-gup-36-2026": {
   "adres": "",
   "branza": "",
@@ -274,6 +286,18 @@
   "sygnatura": "WR1F/GUp/57/2026",
   "syndyk": "Mirosław Stanisławski",
   "uwagi": ""
+ },
+ "jg1j-gups-235-2025": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "ul. Bankowa 32, 58-500 Jelenia Góra",
+  "krs": "",
+  "nazwa": "Firma niepodana (JG1J/GUp-s/235/2025)",
+  "sad": "",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "JG1J/GUp-s/235/2025",
+  "syndyk": "Katarzyna Janecka",
+  "uwagi": "Upadłość osoby fizycznej."
  },
  "ka-x-gup-1193-21": {
   "adres": "Czeladź (miejsce ruchomości)",
@@ -467,6 +491,18 @@
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
+ "komornik-jewula-walbrzych": {
+  "adres": "ul. B. Chrobrego 3/1, 58-300 Wałbrzych",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr VII w Wałbrzychu, ul. B. Chrobrego 3/1, 58-300 Wałbrzych",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Wałbrzychu – Magda Jewuła",
+  "sad": "Sąd Rejonowy w Wałbrzychu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmp 7/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
  "komornik-kafka-knurow": {
   "adres": "Dworcowa 10A/224, 44-190 Knurów",
   "branza": "",
@@ -476,6 +512,42 @@
   "sad": "Sąd Rejonowy w Gliwicach",
   "sprzedajacy": "komornik sądowy",
   "sygnatura": "Km 427/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kedziora-pultusk": {
+  "adres": "Św. Andrzeja Boboli 8, 06-100 Pułtusk",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V w Pułtusku, Św. Andrzeja Boboli 8, 06-100 Pułtusk",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Pułtusku – Marek Kędziora",
+  "sad": "Sąd Rejonowy w Pułtusku",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 28/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kokoszko-warszawa": {
+  "adres": "Terespolska 2/32, 03-813 Warszawa",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr IX, Terespolska 2/32, 03-813 Warszawa",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR dla Warszawy Pragi-Południe w Warszawie – Krzysztof Kokoszko",
+  "sad": "Sąd Rejonowy dla Warszawy Pragi-Południe w Warszawie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kms 59/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kolanski-kalisz": {
+  "adres": "Al. Wolności 17a, 62-800 Kalisz",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Kaliszu, Al. Wolności 17a, 62-800 Kalisz",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Kaliszu – Józef Kolański",
+  "sad": "Sąd Rejonowy w Kaliszu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 601/24",
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
@@ -575,6 +647,30 @@
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
+ "komornik-mrowiec-gliwice": {
+  "adres": "Zawiszy Czarnego 8/1, 44-100 Gliwice",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr X w Gliwicach, Zawiszy Czarnego 8/1, 44-100 Gliwice",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Gliwicach – Przemysław Mrowiec",
+  "sad": "Sąd Rejonowy w Gliwicach",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 40/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-myszka-myslowice": {
+  "adres": "Plac Wolności 6/7, 41-400 Mysłowice",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V w Mysłowicach, Plac Wolności 6/7, 41-400 Mysłowice",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Mysłowicach – Michał Myszka",
+  "sad": "Sąd Rejonowy w Mysłowicach",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 1793/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
  "komornik-nejman-biala-podlaska": {
   "adres": "Piłsudskiego 13/14, 21-500 Biała Podlaska",
   "branza": "",
@@ -584,6 +680,18 @@
   "sad": "Sąd Rejonowy w Białej Podlaskiej",
   "sprzedajacy": "komornik sądowy",
   "sygnatura": "GKm 64/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-opas-kamien-pomorski": {
+  "adres": "ul. Stefana Okrzei 1, 72-400 Kamień Pomorski",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Kamieniu Pomorskim, ul. Stefana Okrzei 1, 72-400 Kamień Pomorski",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Kamieniu Pomorskim – Dawid Opas",
+  "sad": "Sąd Rejonowy w Kamieniu Pomorskim",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 7/26, GKm 34/25",
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
@@ -668,6 +776,18 @@
   "sad": "Sąd Rejonowy w Nowej Soli",
   "sprzedajacy": "komornik sądowy",
   "sygnatura": "GKm 19/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-stengert-nowa-sol": {
+  "adres": "Parafialna 2/LU 3, 67-100 Nowa Sól",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V w Nowej Soli, Parafialna 2/LU 3, 67-100 Nowa Sól",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Nowej Soli – Roman Stengert",
+  "sad": "Sąd Rejonowy w Nowej Soli",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 1764/26",
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
@@ -779,6 +899,30 @@
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
+ "kr1s-gup-53-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "Kancelaria syndyka, ul. Szafera 9/42, 31-543 Kraków",
+  "krs": "",
+  "nazwa": "Firma niepodana (KR1S/GUp/53/2026)",
+  "sad": "Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, VIII Wydział Gospodarczy",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "KR1S/GUp/53/2026",
+  "syndyk": "",
+  "uwagi": "Upadłość osoby fizycznej."
+ },
+ "kr1s-gups-560-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "ul. Floriańska 2, 32-300 Olkusz",
+  "krs": "",
+  "nazwa": "Firma niepodana (KR1S/GUp-s/560/2026)",
+  "sad": "",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "KR1S/GUp-s/560/2026",
+  "syndyk": "adw. Klaudia Herzog",
+  "uwagi": "Upadłość osoby fizycznej."
+ },
  "ks-service": {
   "adres": "",
   "branza": "agencja zatrudnienia",
@@ -886,6 +1030,18 @@
   "sygnatura": "",
   "syndyk": "",
   "uwagi": "Syndyk poda nazwę firmy i sygnaturę akt na prośbę."
+ },
+ "okaidi-poland": {
+  "adres": "",
+  "branza": "sklepy z odzieżą dziecięcą",
+  "kancelaria": "Syndyk masy upadłości Okaidi Poland sp. z o.o. w upadłości, ul. Herbu Janina 5 lok. U07, 02-972 Warszawa",
+  "krs": "",
+  "nazwa": "Okaidi Poland sp. z o.o. w upadłości",
+  "sad": "",
+  "sprzedajacy": "syndyk masy upadłości",
+  "sygnatura": "WA1M/GUp/29/2026",
+  "syndyk": "",
+  "uwagi": "Syndyk sprzedaje też towar (ubrania, zabawki) w osobnych ogłoszeniach."
  },
  "phenomena-light": {
   "adres": "Gliwice",
