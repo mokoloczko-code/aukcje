@@ -1,5 +1,5 @@
 {
- "nowych_w_ostatnim": 71,
- "ostatni_przeglad": "2026-12-07T13:00:00+01:00",
- "zrodla": "Przegląd ręczny (automat nie działa: nieważny token). Portal komorniczy DZIAŁAŁ: 329 obwieszczeń o ruchomościach, 25 nowych od 4.12, dodano 9 (bez zdjęć – portal podaje je tylko przez zablokowane API). OLX: 24 zapytania, 9 nowych. Otomoto: 7 nowych (maszyny budowlane: 0 wyników). Sprzedajemy.pl: 1 nowa. KDR Kraków: bez zmian. AMW: tylko przetarg na odpady. PKO Leasing: 45 nowych aukcji (koniec 8, 10 i 11.12 o 13:00), 41 zakończonych usunięto; niesprzedane auta wracają pod nowym kodem, zwykle 2–4% taniej. WebSearch: pominięty. Nie działało: tabelaofert.pl (403). Usunięto nieistniejące ogłoszenia; oferty z minionym terminem, których ogłoszenia nadal wiszą, zostały. Ceny rynkowe to szacunki."
+ "nowych_w_ostatnim": 57,
+ "ostatni_przeglad": "2026-12-09T11:15:00+01:00",
+ "zrodla": "Przegląd ręczny (automat nie działa: nieważny token). Portal komorniczy DZIAŁAŁ: 333 obwieszczenia o ruchomościach, 26 nowych od 7.12, dodano 12 (bez zdjęć – portal podaje je tylko przez zablokowane API), 2 usunięte. PKO Leasing: 34 nowe aukcje (koniec 10, 11 i 14.12 o 13:00), 19 zakończonych usunięto; koparek obecnie brak. OLX: 24 zapytania, 3 nowe, 1 usunięta. Otomoto: 7 nowych, 2 usunięte, 1 obniżka. Sprzedajemy.pl: 1 nowa. KDR Kraków: bez zmian. AMW: brak przetargów. WebSearch: pominięty. Nie działało: tabelaofert.pl (403). Oferty z minionym terminem, których ogłoszenia nadal wiszą, zostały. Ceny rynkowe to szacunki."
 }

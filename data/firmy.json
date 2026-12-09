@@ -287,6 +287,30 @@
   "syndyk": "Mirosław Stanisławski",
   "uwagi": ""
  },
+ "gw1g-gup-16-2026": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "Biuro Syndyka Mateusz Wardyn, ul. Reymonta 39/4, 71-276 Szczecin",
+  "krs": "",
+  "nazwa": "Firma niepodana (GW1G/GUp/16/2026)",
+  "sad": "",
+  "sprzedajacy": "syndyk masy upadłości",
+  "sygnatura": "GW1G/GUp/16/2026",
+  "syndyk": "Mateusz Wardyn",
+  "uwagi": "Upadłość osoby fizycznej (nazwiska nie podajemy)."
+ },
+ "gw1g-gups-138-2024": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Firma niepodana (GW1G/GUp-s/138/2024)",
+  "sad": "",
+  "sprzedajacy": "syndyk (Otomoto)",
+  "sygnatura": "GW1G/GUp-s/138/2024",
+  "syndyk": "",
+  "uwagi": "Upadłość osoby fizycznej. Oględziny w Gorzowie Wlkp."
+ },
  "jg1j-gups-235-2025": {
   "adres": "",
   "branza": "",
@@ -407,6 +431,18 @@
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
+ "komornik-czarnek-rzeszow": {
+  "adres": "Żołnierzy 9 Dywizji Piechoty 30/5, 35-105 Rzeszów",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Rzeszowie, Żołnierzy 9 Dywizji Piechoty 30/5, 35-105 Rzeszów",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Rzeszowie – Sławomir Czarnek",
+  "sad": "Sąd Rejonowy w Rzeszowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 158/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
  "komornik-dziedzic-minsk-mazowiecki": {
   "adres": "ul. Kazikowskiego 9F, 05-300 Mińsk Mazowiecki",
   "branza": "",
@@ -428,6 +464,18 @@
   "sad": "Sąd Rejonowy w Mielcu",
   "sprzedajacy": "komornik sądowy",
   "sygnatura": "Km 1098/25",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-fatyga-jedrzejow": {
+  "adres": "Parkowa 1/47, 28-300 Jędrzejów",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Jędrzejowie, Parkowa 1/47, 28-300 Jędrzejów",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Jędrzejowie – Marcin Fatyga",
+  "sad": "Sąd Rejonowy w Jędrzejowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 4/26, GKm 3/26; GKm 5/26; GKm 9/26; GKm 12/26; GKm 45/26",
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
@@ -515,6 +563,18 @@
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
+ "komornik-kampa-wroclaw": {
+  "adres": "Olszewskiego 7, 51-642 Wrocław",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II we Wrocławiu, Olszewskiego 7, 51-642 Wrocław",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR dla Wrocławia-Śródmieścia we Wrocławiu – Michał Kampa",
+  "sad": "Sąd Rejonowy dla Wrocławia-Śródmieścia we Wrocławiu",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 1613/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
  "komornik-kedziora-pultusk": {
   "adres": "Św. Andrzeja Boboli 8, 06-100 Pułtusk",
   "branza": "",
@@ -551,6 +611,30 @@
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
+ "komornik-kovacic-piotrkow-trybunalski": {
+  "adres": "Armii Krajowej 18/308, 97-300 Piotrków Trybunalski",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr IX w Piotrkowie Trybunalskim, Armii Krajowej 18/308, 97-300 Piotrków Trybunalski",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Piotrkowie Trybunalskim – Joanna Kovačić",
+  "sad": "Sąd Rejonowy w Piotrkowie Trybunalskim",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 45/25, GKm 19/26, GKM 19/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kowalik-pila": {
+  "adres": "A. Grottgera 3C/1L, 64-920 Piła",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr III w Pile, A. Grottgera 3C/1L, 64-920 Piła",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Pile – Krzysztof Kowalik",
+  "sad": "Sąd Rejonowy w Pile",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 26/26, GKm 34/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
  "komornik-kowalski-miastko": {
   "adres": "ul. Kaszubska 21, 77-200 Miastko",
   "branza": "",
@@ -560,6 +644,18 @@
   "sad": "Sąd Rejonowy w Miastku",
   "sprzedajacy": "komornik sądowy",
   "sygnatura": "Kmp 30/13",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-kraul-starogard-gdanski": {
+  "adres": "Pelplińska 18A, 83-200 Starogard Gdański",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr II w Starogardzie Gdańskim, Pelplińska 18A, 83-200 Starogard Gdański",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Starogardzie Gdańskim – Jakub Kraul",
+  "sad": "Sąd Rejonowy w Starogardzie Gdańskim",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmn 302/26, KMN 302/26",
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
@@ -719,6 +815,18 @@
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
+ "komornik-pucko-lodz": {
+  "adres": "ul. Próchnika 7, 90-408 Łódź",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr IV w Łodzi, ul. Próchnika 7, 90-408 Łódź",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR dla Łodzi-Śródmieścia w Łodzi – Maciej Pucko",
+  "sad": "Sąd Rejonowy dla Łodzi-Śródmieścia w Łodzi",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "GKm 29/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
  "komornik-saniukowicz-bialystok": {
   "adres": "ul. Piękna 1/206, 15-282 Białystok",
   "branza": "",
@@ -740,6 +848,30 @@
   "sad": "Sąd Rejonowy w Bydgoszczy",
   "sprzedajacy": "komornik sądowy",
   "sygnatura": "Kmp 18/22",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-siekanska-ptaszynska-przysucha": {
+  "adres": "ul. Krakowska 34 a, 26-400 Przysucha",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Przysusze, ul. Krakowska 34 a, 26-400 Przysucha",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Przysusze – Katarzyna Siekańska-Ptaszyńska",
+  "sad": "Sąd Rejonowy w Przysusze",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 406/23, Km 171/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu. Obwieszczenie podpisała Katarzyna Siekańska-Ptaszyńska jako zastępca komornika Eugeniusza Chruścińskiego."
+ },
+ "komornik-sienkiewicz-radzyn-podlaski": {
+  "adres": "ul. Stefana Kardynała Wyszyńskiego 3A, 21-300 Radzyń Podlaski",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr I w Radzyniu Podlaskim, ul. Stefana Kardynała Wyszyńskiego 3A, 21-300 Radzyń Podlaski",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Radzyniu Podlaskim – Andrzej Sienkiewicz",
+  "sad": "Sąd Rejonowy w Radzyniu Podlaskim",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kms 196/26",
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
@@ -860,6 +992,30 @@
   "sad": "Sąd Rejonowy dla Wrocławia-Fabrycznej we Wrocławiu",
   "sprzedajacy": "komornik sądowy",
   "sygnatura": "GKm 108/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-wilczak-legionowo": {
+  "adres": "Husarska 4/1, 05-120 Legionowo",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr VIII w Legionowie, Husarska 4/1, 05-120 Legionowo",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Legionowie – Michał Wilczak",
+  "sad": "Sąd Rejonowy w Legionowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Kmp 19/26",
+  "syndyk": "",
+  "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
+ },
+ "komornik-wilk-dzierzoniow": {
+  "adres": "Wrocławska 35/1, 58-200 Dzierżoniów",
+  "branza": "",
+  "kancelaria": "Kancelaria Komornicza nr V w Dzierżoniowie, Wrocławska 35/1, 58-200 Dzierżoniów",
+  "krs": "",
+  "nazwa": "Komornik Sądowy przy SR w Dzierżoniowie – Paweł Wilk",
+  "sad": "Sąd Rejonowy w Dzierżoniowie",
+  "sprzedajacy": "komornik sądowy",
+  "sygnatura": "Km 1644/26, KM 1535/26, KM 1536/26, KM 1538/26, KM 1539/26, KM 1654/26, KM 1714/26",
   "syndyk": "",
   "uwagi": "Egzekucja komornicza (licytacja ruchomości), a nie upadłość. Dane dłużnika nie są podane w obwieszczeniu."
  },
@@ -994,6 +1150,18 @@
   "sygnatura": "",
   "syndyk": "",
   "uwagi": "Maszyny stolarskie, pojazdy i inne ruchomości po obniżce do 66% wyceny. Wykaz z cenami na stronie syndyka."
+ },
+ "media-service-zawada": {
+  "adres": "",
+  "branza": "",
+  "kancelaria": "",
+  "krs": "",
+  "nazwa": "Media Service Zawada w upadłości (forma prawna niepodana)",
+  "sad": "Sąd Rejonowy dla m.st. Warszawy (wg sygnatury WA1M)",
+  "sprzedajacy": "syndyk (Otomoto, konto prywatne)",
+  "sygnatura": "WA1M/GUp/57/2026",
+  "syndyk": "",
+  "uwagi": "Nazwa wg ogłoszenia: „postępowanie MEDIA SERVICE ZAWADA”. Oferty e-mailem na adres w domenie kancelarialege.pl. Syndyk sprzedaje dwa auta: VW T-Cross i Suzuki Vitara, oba za 90% oszacowania, bez faktury VAT."
  },
  "meetlify": {
   "adres": "ul. Aleksandra Lubomirskiego 27 lok. 1, 31-509 Kraków",
